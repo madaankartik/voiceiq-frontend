@@ -7,6 +7,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../co
 import { Input } from '../components/ui/input';
 import { Mic, BarChart3, TrendingUp, Users } from 'lucide-react';
 import toast from 'react-hot-toast';
+import GoogleSignInButton from '../components/GoogleSignInButton';
 
 function Login() {
   const [email, setEmail] = useState('');
@@ -150,6 +151,7 @@ function Login() {
                   {loading ? 'Signing in...' : 'Sign in'}
                 </Button>
               </form>
+              <GoogleSignInButton text="signin_with" />
               <div className="mt-6 mb-4 text-center text-sm">
                 <span className="text-muted-foreground">Don't have an account? </span>
                 <Link to="/signup" className="text-primary font-semibold hover:underline">
