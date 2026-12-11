@@ -18,6 +18,7 @@ import Upload from './pages/Upload';
 import CallDetail from './pages/CallDetail';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
+import { PrivacyPolicy, TermsOfService } from './pages/Legal';
 import { LogOut } from 'lucide-react';
 
 function Navigation() {
@@ -63,7 +64,7 @@ function Navigation() {
     });
   };
 
-  if (location.pathname === '/login' || location.pathname === '/signup') {
+  if (['/login', '/signup', '/privacy', '/terms'].includes(location.pathname)) {
     return null;
   }
 
@@ -145,6 +146,8 @@ function AppRoutes() {
     <Routes>
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Signup />} />
+      <Route path="/privacy" element={<PrivacyPolicy />} />
+      <Route path="/terms" element={<TermsOfService />} />
       <Route
         path="/"
         element={

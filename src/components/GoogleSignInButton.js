@@ -1,5 +1,5 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { GoogleLogin } from '@react-oauth/google';
 import toast from 'react-hot-toast';
 import { useAuth } from '../contexts/AuthContext';
@@ -40,6 +40,11 @@ function GoogleSignInButton({ text = 'continue_with' }) {
           width="360"
         />
       </div>
+      <p className="mt-3 text-center text-xs text-muted-foreground">
+        By continuing you agree to our{' '}
+        <Link to="/terms" className="underline">Terms</Link> and{' '}
+        <Link to="/privacy" className="underline">Privacy Policy</Link>.
+      </p>
     </>
   );
 }
