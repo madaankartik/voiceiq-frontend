@@ -7,7 +7,7 @@ const LAST_UPDATED = 'December 11, 2026';
 function LegalLayout({ title, children }) {
   return (
     <div className="max-w-3xl mx-auto py-8 space-y-6 text-foreground">
-      <Link to="/login" className="text-primary font-semibold hover:underline">← Back to VoiceIQ</Link>
+      <Link to="/" className="text-indigo-600 font-semibold hover:underline">← Back to VoiceIQ</Link>
       <h1 className="text-3xl font-bold">{title}</h1>
       <p className="text-sm text-muted-foreground">Last updated: {LAST_UPDATED}</p>
       <div className="space-y-5 leading-relaxed">{children}</div>

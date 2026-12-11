@@ -45,7 +45,7 @@ function Signup() {
 
   return (
     <div className="fixed inset-0 flex w-full h-full overflow-hidden">
-      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-primary via-primary/90 to-primary/80 h-full">
+      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-indigo-600 via-indigo-600 to-violet-700 h-full">
         <div className="relative w-full h-full overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-20 left-20 w-72 h-72 bg-white rounded-full blur-3xl"></div>
@@ -107,6 +107,7 @@ function Signup() {
 
       <div className="flex-1 flex items-center justify-center bg-background w-full h-full overflow-y-auto">
         <div className="w-full max-w-md p-6">
+          <Link to="/" className="mb-6 inline-flex items-center gap-1 text-sm text-slate-500 hover:text-slate-800">← Back to home</Link>
           <div className="lg:hidden text-center space-y-3 mb-6">
             <div className="flex items-center justify-center gap-3">
               <div className="p-3 rounded-xl bg-primary/10">

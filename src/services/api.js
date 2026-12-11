@@ -42,13 +42,16 @@ export const getCurrentUser = async () => {
   return response.data;
 };
 
-export const uploadCall = async (file) => {
+export const uploadCall = async (file, onProgress) => {
   const formData = new FormData();
   formData.append('audio', file);
 
   const response = await api.post('/upload/call', formData, {
     headers: {
       'Content-Type': 'multipart/form-data'
+    },
+    onUploadProgress: (e) => {
+      if (onProgress && e.total) onProgress(Math.round((e.loaded / e.total) * 100));
     }
   });
   return response.data;
